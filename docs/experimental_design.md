@@ -29,7 +29,7 @@ Apakah kompleksitas Rademacher empiris dari kelas linear B-terbatas berada di ba
 | 500 | 0.0360 | 0.0447 | 0/30 | 0.0003 | 0.1442 |
 
 - Kemiringan log-log rata-rata Rademacher terhadap $n$: $-0.5002$ (teori: $-0.5$).
-- Rasio empiris/batas sekitar $0.8$ dan stabil di semua $n$.
+- Rasio $\hat{\mathfrak{R}}/(BR/\sqrt n)$ dihitung langsung dari CSV: rata-rata $0.803$, $0.808$, $0.801$, $0.805$, $0.804$, $0.804$ untuk $n=10,20,50,100,200,500$; rentang per ulangan $0.72$–$0.87$. Nilai ini dihitung dengan kode, bukan dari pembacaan grafik.
 
 ## Interpretasi (dipisah dari fakta)
 - **Fakta numerik:** tidak ada pelanggaran $\hat{\mathfrak{R}}\le BR/\sqrt n$ pada 180 ulangan.

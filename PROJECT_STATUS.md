@@ -2,35 +2,20 @@
 
 Pembaruan terakhir: 21 Desember 2026 (WIB).
 
-| Item | Status |
-|---|---|
-| Fase 0 — Audit lingkungan | Selesai (commit `chore: struktur awal`, PUBLIC) |
-| Fase 1 — Desain dan tinjauan literatur | Draf selesai, sedang di PR `research/literature-review` |
-| Fase 2 — Fondasi matematika | Belum dimulai |
-| Fase 3 — Implementasi inti | Belum dimulai |
-| Fase 4 — Verifikasi manual | Belum dimulai |
-| Fase 5 — Eksperimen terkontrol | Belum dimulai |
-| Fase 6 — Eksperimen lanjutan | Belum dimulai |
-| Fase 7 — Analisis | Belum dimulai |
-| Fase 8 — Dokumentasi | Belum dimulai |
-| Fase 9 — Audit akhir | Belum dimulai |
+| Fase | Status | Bukti |
+|---|---|---|
+| 0 — Audit lingkungan | SELESAI | Repo PUBLIC, commit `chore: struktur awal` |
+| 1 — Desain dan tinjauan literatur | SELESAI (PR #1, merged) | `research/literature_review.md`, 20+ referensi diverifikasi via Crossref/arXiv; 2 entri gagal verifikasi dibuang |
+| 2 — Fondasi matematika | SELESAI (PR #2, merged) | `docs/mathematical_foundations.md`: Proposisi 2.1, 2.2 dibuktikan; 2.3, 2.4 hanya dikutip |
+| 3 — Implementasi inti | SELESAI (PR #2, merged) | `src/project_package/rademacher.py`, uji unit lulus, CI hijau |
+| 4 — Verifikasi manual | SELESAI (sebagian) | `manual_calculations/01`, `02`; entri bukti CALC-015, CALC-016 (latexmk exit 0) |
+| 5 — Eksperimen terkontrol | SELESAI (PR #3, merged) | 180 ulangan, 0 pelanggaran batas Rademacher, reproduksi hash identik |
+| 6 — Eksperimen lanjutan | BELUM | Sensitivitas terhadap noise, d, dan B belum dikerjakan |
+| 7 — Analisis akhir | BELUM | — |
+| 8 — Dokumentasi/laporan | PARSIAL | README masih versi Fase 0 |
+| 9 — Audit akhir | BELUM | `FINAL_AUDIT.md` belum dibuat |
 
-## Branch aktif
-`research/literature-review`
-
-## File baru pada milestone ini
-- research/literature_review.md
-- research/research_questions.md
-- docs/methodology.md
-- PROJECT_STATUS.md
-
-## Verifikasi pada milestone ini
-- DOI dan arXiv ID diverifikasi melalui Crossref dan API arXiv (lihat `research/literature_review.md`).
-- Tidak ada kode dijalankan; tidak ada pengujian yang diklaim.
-
-## Kendala
-- Semantic Scholar membatasi laju; pencarian kebaruan belum lengkap.
-- Dua DOI gagal verifikasi dan dibuang; satu buku (Wainwright / Weyl) belum punya DOI terverifikasi.
-
-## Pekerjaan berikutnya
-Fase 2: definisi, lemma, dan pembuktian di `docs/mathematical_foundations.md`.
+## Catatan batasan (wajib dibaca)
+- Proposisi 2.3 (contraction) dan 2.4 (batas generalisasi) **dikutip, belum dibuktikan ulang**.
+- Hasil B4 (kontraksi Lipschitz) dan B5 (Sobolev 1D) **belum dikerjakan**.
+- Bukti numerik bukan bukti matematis.
