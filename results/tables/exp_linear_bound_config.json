@@ -1,0 +1,19 @@
+{
+  "nama": "exp_linear_bound",
+  "seed": 20261221,
+  "n_list": [
+    10,
+    20,
+    50,
+    100,
+    200,
+    500
+  ],
+  "d": 5,
+  "B": 1.0,
+  "R_target": 1.0,
+  "noise_sigma": 0.5,
+  "ulangan": 30,
+  "n_test": 5000,
+  "mc_draws_rademacher": 2000
+}

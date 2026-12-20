@@ -1,0 +1,12 @@
+n,ulangan,rad_mean,bound_BR_sqrt_n,rad_viol,gap_mean_scaled,gap_bound_full,gap_viol
+10,30,0.254027,0.316228,0,0.0147695,1.01948,0
+20,30,0.180642,0.223607,0,0.00751797,0.72088,0
+50,30,0.113281,0.141421,0,0.00310461,0.455925,0
+100,30,0.0804516,0.1,0,0.00128547,0.322387,0
+200,30,0.0568781,0.0707107,0,0.000282266,0.227962,0
+500,30,0.0359565,0.0447214,0,0.000255258,0.144176,0
+
+Pelanggaran batas Rademacher: 0
+Pelanggaran batas generalisasi (terskala): 0
+Kemiringan log-log rad_mean vs n: -0.5002 (teori batas: -0.5)
+Grafik disimpan: results/figures/rademacher_vs_n.png
