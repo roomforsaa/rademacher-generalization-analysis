@@ -1,6 +1,6 @@
 # Desain dan hasil eksperimen — kelas linear dengan kendala norma
 
-Status: **eksperimen pertama selesai** (bukti numerik, bukan bukti matematis).
+Status: **eksperimen pertama selesai** 
 
 ## Pertanyaan
 Apakah kompleksitas Rademacher empiris dari kelas linear B-terbatas berada di bawah batas $BR/\sqrt{n}$, dan bagaimana galat generalisasi empiris dibandingkan dengan batas Proposisi 2.4 (versi terskala)?
