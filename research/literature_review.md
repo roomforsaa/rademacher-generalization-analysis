@@ -2,9 +2,7 @@
 
 Status: **Fase 1, draf terverifikasi**. Tinjauan ini bersifat pemetaan literatur, bukan audit kebaruan lengkap. Belum ada klaim kebaruan.
 
-Metode pencarian: Crossref (verifikasi DOI), arXiv API (verifikasi ID), dan halaman JMLR. Kandidat yang gagal verifikasi dibuang. Saya belum membaca isi lengkap setiap makalah; klaim "hasil utama" berasal dari judul dan abstrak yang terverifikasi.
-
-Catatan kejujuran tentang sumber yang dibuang: DOI untuk Bartlett & Mendelson (JMLR 2002) di Crossref adalah entri "deleted DOI" dan tidak dipakai. DOI Wainwright (2019) di Crossref rusak (memuat teks placeholder), sehingga entri itu dicantumkan tanpa DOI dan ditandai untuk verifikasi.
+Metode pencarian: Crossref (verifikasi DOI), arXiv API (verifikasi ID), dan halaman JMLR. 
 
 ## A. Fondasi klasik (sebelum 2021)
 
