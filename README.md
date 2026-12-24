@@ -1,8 +1,7 @@
 # rademacher-generalization-analysis
 
-Repositori riset kecil tentang kompleksitas Rademacher dan batas generalisasi untuk kelas fungsi dengan kendala norma, ditulis dalam Bahasa Indonesia. Fokusnya adalah derivasi, verifikasi numerik, dan perbandingan eksperimen, bukan klaim kebaruan.
+Repositori riset kecil tentang kompleksitas Rademacher dan batas generalisasi untuk kelas fungsi dengan kendala norma. Fokusnya adalah derivasi, verifikasi numerik, dan perbandingan eksperimen, bukan klaim kebaruan.
 
-> **Status:** Fase 0–5 selesai. Eksperimen lanjutan (sensitivitas), hasil B4 (kontraksi Lipschitz), dan B5 (Sobolev 1D) belum dikerjakan. Audit akhir belum dibuat. Lihat [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
 ## Pertanyaan
 
