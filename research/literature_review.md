@@ -53,7 +53,4 @@ Metode pencarian: Crossref (verifikasi DOI), arXiv API (verifikasi ID), dan hala
 Catatan: referensi [5] dan [6] diverifikasi lewat DOI buku; nomor halaman dan edisi belum dicocokkan dengan halaman penerbit.
 
 
-## Catatan verifikasi yang belum selesai
-- Volume, nomor, dan halaman untuk entri jurnal dan prosiding belum diverifikasi dari sumber penerbit. Entri yang bertanda "belum diverifikasi" tidak boleh dikutip dengan rincian itu di laporan final.
-- Entri buku dengan tahun terbit yang berbeda di Crossref harus diperiksa di halaman penerbit.
-- Koreksi dari audit ini: Tikhomirov dan Kolmogorov tidak berada dalam *Selected Works of A. N. Kolmogorov* seperti versi awal draf; judul buku induk diganti dengan entri Crossref.
+
