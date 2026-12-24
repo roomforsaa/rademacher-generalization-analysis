@@ -27,7 +27,7 @@ Metode pencarian: Crossref (verifikasi DOI), arXiv API (verifikasi ID), dan hala
 | [12] Golowich, Rakhlin & Shamir, arXiv:1712.06541 (2017) | Kompleksitas sampel | Kompleksitas sampel jaringan saraf yang tidak bergantung ukuran | Dekat dengan Hasil B2–B3 |
 | [13] Neyshabur, Tomioka & Srebro, arXiv:1503.00036 (2015) | Kontrol kapasitas berbasis norma | Kapasitas berbasis norma | Kendala norma, Hasil B2 |
 
-## Ringkasan celah (jujur)
+## Ringkasan celah 
 
 1. Hasil dasar (kelas linear dengan norma ℓ2 dan kontraksi Lipschitz) **sudah mapan**; proyek ini hanya dapat mereplikasi dan memverifikasinya.
 2. Untuk ruang Sobolev, pendekatan covering number dan entropi metrik sudah banyak dikaji (lihat [7], [8]). Hasil B5 harus dibatasi pada kasus 1D dengan penurunan eksplisit.
