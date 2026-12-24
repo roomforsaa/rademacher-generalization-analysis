@@ -20,7 +20,7 @@ Sumber: `results/tables/exp_linear_bound_summary.txt`, grafik `results/figures/r
 ## Yang dibuktikan dan yang tidak
 
 - **Dibuktikan** (`docs/mathematical_foundations.md`): Proposisi 2.1, $\hat{\mathfrak{R}}_S(\mathcal{F}_B)\le BR/\sqrt n$; Proposisi 2.2, enumerasi eksak untuk kelas hingga.
-- **Dikutip, tidak dibuktikan ulang:** Proposisi 2.3 (contraction principle, Ledoux–Talagrand) dan Proposisi 2.4 (batas generalisasi uniform). Keduanya bergantung pada asumsi dan konvensi konstanta yang harus dicocokkan dengan sumber sebelum dipakai di laporan final.
+- **Dikutip, tidak dibuktikan ulang:** Proposisi 2.3 (contraction principle, Ledoux–Talagrand) dan Proposisi 2.4 (batas generalisasi uniform). Keduanya bergantung pada asumsi dan konvensi konstanta.
 - **Tidak diklaim:** batas universal untuk ruang Sobolev; ketatnya batas di luar konfigurasi yang diuji.
 - **Batas generalisasi terskala sangat longgar:** pada $n=10$ nilainya di atas 1 setelah normalisasi. Tidak adanya pelanggaran tidak membuat batas itu informatif.
 - **Estimator bukan ERM global:** kuadrat terkecil lalu proyeksi ke bola $B$, dengan loss dipotong ke $[0,c]$. Gap yang diukur adalah gap estimator ini.
@@ -42,7 +42,7 @@ python scripts/run_experiments.py configs/exp_linear_bound.json
 python scripts/analyze_bounds.py > results/tables/exp_linear_bound_summary.txt
 ```
 
-Seed utama: 20261221. Eksperimen berjalan di CPU dalam beberapa detik.
+Seed utama: 20261221. 
 
 ## Struktur
 
